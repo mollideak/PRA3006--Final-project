@@ -4,6 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>MS Drug Map: Visualising Multiple sclerosis treatments by drug class</title>
+  <style>
+    :root {
+      --bg: #f5f7f8;
+      --ink: #1d2b36;
+      --muted: #5b6b78;
+      --drug: #8aa0b0;
+      --accent: #2a6f97;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    header { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 1rem; }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 .75rem; }
+    header p { color: var(--muted); margin: 0; }
+    main { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem 3rem; }
+    #status { color: var(--muted); font-style: italic; min-height: 1.6rem; }
+    #viz { width: 100%; height: 70vh; min-height: 420px; background: #fff; border: 1px solid #d8e0e5; }
+    #viz text { font: 12px Georgia, serif; fill: var(--ink); pointer-events: none; }
+    .dim { opacity: .12; }
+    footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem 3rem; color: var(--muted); font-size: .9rem; }
+  </style>
     
 </head>
 <body>
