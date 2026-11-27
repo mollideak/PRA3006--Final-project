@@ -86,6 +86,8 @@
         .force("link", d3.forceLink(links).id(d => d.id).distance(70))
         .force("charge", d3.forceManyBody().strength(-160))
         .force("center", d3.forceCenter(width / 2, height / 2))
+        .force("x", d3.forceX(width / 2).strength(0.02))
+        .force("y", d3.forceY(height / 2).strength(0.02))
         .force("collide", d3.forceCollide(16));
 
       const link = svg.append("g").attr("stroke", "#b8c4cc").selectAll("line")
@@ -113,11 +115,17 @@
         link.classed("dim", l => l.source.id !== hovered.id && l.target.id !== hovered.id);
       }).on("mouseout", () => { node.classed("dim", false); link.classed("dim", false); });
 
+      const pad = 20;
       sim.on("tick", () => {
-        link.attr("x1", d => d.source.x).attr("y1", d => d.source.y)
-            .attr("x2", d => d.target.x).attr("y2", d => d.target.y);
-        node.attr("transform", d => `translate(${d.x},${d.y})`);
+      nodes.forEach(d => {
+         d.x = Math.max(pad, Math.min(width - pad, d.x));
+        d.y = Math.max(pad, Math.min(height - pad, d.y));
       });
+      
+  link.attr("x1", d => d.source.x).attr("y1", d => d.source.y)
+      .attr("x2", d => d.target.x).attr("y2", d => d.target.y);
+  node.attr("transform", d => `translate(${d.x},${d.y})`);
+});
     }
 
     loadData()
