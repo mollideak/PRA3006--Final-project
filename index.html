@@ -6,27 +6,27 @@
     <title>MS Drug Map: Visualising Multiple sclerosis treatments by drug class</title>
   <style>
     :root {
-      --bg: #f5f7f8;
-      --ink: #1d2b36;
-      --muted: #5b6b78;
-      --drug: #8aa0b0;
-      --accent: #2a6f97;
+      --bg: #e1ded8a9;
+      --ink: #351925;
+      --muted: #272627;
+      --drug: #69526e;
+      --accent: #6a4968;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: Helvetica, serif;
       color: var(--ink);
       background: var(--bg);
       line-height: 1.6;
     }
     header { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 1rem; }
     h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 .75rem; }
-    header p { color: var(--muted); margin: 0; }
+    header p { color: var(--muted); margin: 0 0 .75rem; }
     main { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem 3rem; }
     #status { color: var(--muted); font-style: italic; min-height: 1.6rem; }
     #viz { width: 100%; height: 70vh; min-height: 420px; background: #fff; border: 1px solid #d8e0e5; }
-    #viz text { font: 12px Georgia, serif; fill: var(--ink); pointer-events: none; }
+    #viz text { font: 12px Helvetica, serif; fill: var(--ink); pointer-events: none; }
     .dim { opacity: .12; }
     footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem 3rem; color: var(--muted); font-size: .9rem; }
   </style>
@@ -34,8 +34,21 @@
 </head>
 <body>
   <header>
-    <h1>MS Drug Map</h1>
-    <p>The following network displays several classes and examples of drugs that are currently used to treat Multiple Sclerosis. The specific drug names are displayed as smaller grey nodes of the network, and the edges connect them to the class of drug they belong to. Hovering over the drug name allows you to highlight the class(es) and doing the same with the drug class allows for better visualisation of the individual drugs belonging to selected class.</p>
+    <h1>Multiple Sclerosis Drug Map</h1>
+    <p> Multiple Sclerosis (MS) is a chronic autoimmune condition that affects the central nervous system (the brain and spinal cord). It is a demyelinating disease, which means that the conductive sheet that covers the axons of neurons are broken down leading to network dysnychrony and ineffective communication between neurons and different areas of the brain. </p>
+    <p> Symptoms of the disease varies greatly among individuals and based on the stage and specifc type of MS; however, common symptoms include: </p>
+    <ul>
+      <li>fatigue;</li>
+      <li>problems with vision;</li>
+      <li>numbness or tingling in different areas of the body;</li>
+      <li>poor coordination (dizziness, clumsiness, etc.);</li>
+      <li>muscle weakness;</li>
+      <li>cramps or spasms;</li>
+      <li>and a range of cognitive problems (confusion, memory issues, etc.).</li>
+    </ul>
+    <p> There are currently no cure for MS; however, there are several classes and examples of drugs on the market that are used to manage disease progression and provide symptomatic relief. The following network displays some of these.</p>
+    <h3>How to read the network?</h3>
+    <p> The specific drug names are displayed as smaller purple nodes of the network, and the edges connect them to the class of drug they belong to. Hovering over the drug name allows you to highlight the class(es) and doing the same with the drug class allows for better visualisation of the individual drugs belonging to selected class.</p>
     
   </header>
   <main>
